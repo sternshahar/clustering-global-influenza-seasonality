@@ -1,0 +1,177 @@
+country,location,latitude,band,koppen_major,cluster
+Afghanistan,Afghanistan,33.8210233462404,NH-temperate,Continental,3
+Argentina,Argentina,-35.59741199856192,SH-temperate,Temperate,2
+Armenia,Armenia,40.05706376844847,NH-temperate,Continental,3
+Australia,New South Wales,-32.71024998944814,SH-temperate,Temperate,2
+Australia,Northern Territory,-17.59251751512945,Tropics,Tropical,2
+Australia,Queensland-Central,-22.47799998585812,Tropics,Temperate,2
+Australia,Queensland-South,-27.069849986887288,SH-temperate,Temperate,2
+Australia,Queensland-Tropics,-15.29359996593586,Tropics,Tropical,2
+Australia,South Australia,-31.836699822395705,SH-temperate,Temperate,2
+Australia,Tasmania,-42.12504999256675,SH-temperate,Temperate,2
+Australia,Victoria,-36.51929975513858,SH-temperate,Temperate,2
+Australia,Western Australia,-23.99404990402092,SH-temperate,Temperate,2
+Austria,Austria,47.67834411032004,NH-temperate,Continental,3
+Bahrain,Bahrain,26.00208042340168,NH-temperate,Dry,1
+Bangladesh,Bangladesh,23.64904854650885,NH-temperate,Temperate,2
+Belarus,Belarus,53.61933730429124,NH-temperate,Continental,3
+Bhutan,Bhutan,27.523971204041707,NH-temperate,Temperate,1
+Bolivia,Bolivia,-16.173894249350624,Tropics,Tropical,2
+Brazil,Bahia,-13.37726284111226,Tropics,Tropical,2
+Brazil,Espírito Santo,-19.57826127244925,Tropics,Tropical,2
+Brazil,Mato Grosso + Mato Grosso do Sul,-15.52763068423918,Tropics,Tropical,2
+Brazil,Minas Gerais,-18.514063347097032,Tropics,Tropical,2
+Brazil,Paraná,-24.596611614210445,SH-temperate,Temperate,2
+Brazil,Rio Grande do Sul,-30.3513729659598,SH-temperate,Temperate,2
+Brazil,Rio de Janeiro,-22.059350870580605,Tropics,Tropical,2
+Brazil,Santa Catarina,-27.6511212364852,SH-temperate,Temperate,2
+Brazil,São Paulo,-22.51436183068553,Tropics,Temperate,2
+Burkina Faso,Burkina Faso,12.222613040076627,Tropics,Dry,1
+Cambodia,Cambodia,12.558768983437902,Tropics,Tropical,2
+Cameroon,Cameroon,7.340276225220513,Tropics,Tropical,1
+Canada,Alberta (AB),54.11404023613488,NH-temperate,Continental,3
+Canada,British Columbia (BC),54.13080471217948,NH-temperate,Temperate,3
+Canada,Canada Northern Territories (YT+NT+NU),65.30746005460212,NH-temperate,Continental,3
+Canada,Manitoba (MB),54.18008645200764,NH-temperate,Continental,3
+Canada,Northern Ontario,53.91775134712078,NH-temperate,Continental,3
+Canada,Nova scotia,44.72477853374849,NH-temperate,Continental,3
+Canada,Saskatchewan (SK),54.12932325759272,NH-temperate,Continental,3
+Canada,london,48.69428973538624,NH-temperate,Continental,3
+Canada,montreal,53.02279250655005,NH-temperate,Continental,3
+Canada,new brunswic,46.54293430330996,NH-temperate,Continental,3
+Canada,newfoundland,55.608791272564936,NH-temperate,Continental,3
+Canada,ottawa,48.69428973538624,NH-temperate,Continental,3
+Canada,region nord est quebec,53.02279250655005,NH-temperate,Continental,3
+Canada,toronto,48.69428973538624,NH-temperate,Continental,3
+Central African Republic,Central African Republic,6.594650035914041,Tropics,Tropical,2
+Chile,Chile Desert North (BWk/BSk),-24.680439652932705,SH-temperate,Dry,2
+Chile,Chile Mediterranean Central (Csb/Csa),-35.98313125871057,SH-temperate,Temperate,2
+Chile,Chile Temperate South (Cfb/ET),-47.71821043640626,SH-temperate,Temperate,2
+China,North China,39.19670229044534,NH-temperate,Continental,3
+China,South China,27.434393157553192,NH-temperate,Temperate,1
+"China, Hong Kong SAR","China, Hong Kong SAR",22.411200239979177,Tropics,Temperate,1
+Colombia,Colombia,4.072862041740713,Tropics,Tropical,1
+Costa Rica,Costa Rica,9.62101875896222,Tropics,Tropical,1
+Cuba,Cuba,21.509466578157628,Tropics,Tropical,1
+Côte d’Ivoire,Côte d’Ivoire,7.519515941351728,Tropics,Tropical,1
+Democratic Republic of the Congo,Democratic Republic of the Congo,-3.9873007145015,Tropics,Tropical,1
+Denmark,Denmark,56.25281317651007,NH-temperate,Temperate,3
+Dominican Republic,Dominican Republic,18.76715553897029,Tropics,Tropical,1
+Ecuador,Ecuador,-1.7887190148325791,Tropics,Tropical,1
+Egypt,Egypt,26.712974441714,NH-temperate,Dry,1
+El Salvador,El Salvador,13.80622550434535,Tropics,Tropical,2
+Estonia,Estonia,58.57479473020472,NH-temperate,Continental,3
+Ethiopia,Ethiopia,9.129090510597187,Tropics,Temperate,1
+Finland,Finland,64.46393877703096,NH-temperate,Continental,3
+France,France,46.52753299971034,NH-temperate,Temperate,3
+French Guiana,French Guiana,3.92602761754012,Tropics,Tropical,1
+Georgia,Georgia,42.28692483419944,NH-temperate,Temperate,3
+Germany,Germany,50.853762467009176,NH-temperate,Temperate,3
+Ghana,Ghana,7.937785327244315,Tropics,Tropical,1
+Guatemala,Guatemala,15.761928447071504,Tropics,Temperate,1
+Haiti,Haiti,18.98204647071753,Tropics,Tropical,1
+Honduras,Honduras,14.504658227335318,Tropics,Tropical,1
+Iceland,Iceland,64.92007065012389,NH-temperate,Temperate,3
+India,India,21.150626727023624,Tropics,Temperate,1
+Indonesia,Indonesia,0.104905502768905,Tropics,Tropical,1
+Iran,Iran,32.118867383325934,NH-temperate,Dry,3
+Iraq,Iraq,33.125084883956504,NH-temperate,Dry,3
+Israel,Israel,31.42851676484329,NH-temperate,Temperate,3
+Jamaica,Jamaica,18.119146923809986,Tropics,Tropical,1
+Japan,Japan1,42.5509235683922,NH-temperate,Continental,3
+Japan,Japan2,35.30032746066064,NH-temperate,Temperate,3
+Jordan,Jordan,31.26984876824637,NH-temperate,Dry,3
+Kazakhstan,Kazakhstan,47.47807002135941,NH-temperate,Continental,3
+Kenya,Kenya,0.154823685579775,Tropics,Tropical,1
+Laos,Laos,18.153647542104,Tropics,Tropical,1
+Lebanon,Lebanon,33.86919987628307,NH-temperate,Temperate,3
+Madagascar,Madagascar,-18.63380145574535,Tropics,Temperate,1
+Malaysia,Malaysia,3.985805561211613,Tropics,Tropical,1
+Mali,Mali,17.44076882461501,Tropics,Dry,1
+Mauritius,Mauritius,-20.253635186629563,Tropics,Tropical,1
+Mexico,Mexico,23.32534409475635,Tropics,Temperate,3
+Mongolia,Mongolia,46.60312550333485,NH-temperate,Dry,3
+Morocco,Morocco,28.40770887903884,NH-temperate,Temperate,3
+Nepal,Nepal,28.34971707939248,NH-temperate,Temperate,1
+Netherlands,Netherlands,52.07993546059048,NH-temperate,Temperate,3
+New Caledonia,New Caledonia,-21.233819077145867,Tropics,Tropical,1
+Nicaragua,Nicaragua,12.845728495533724,Tropics,Tropical,2
+Niger,Niger,17.51216078038329,Tropics,Dry,1
+Nigeria,Nigeria,9.040650690909262,Tropics,Tropical,1
+Norway,Norway,79.8368580383184,NH-temperate,Continental,3
+Oman,Oman,20.756557479960232,Tropics,Dry,1
+Pakistan,Pakistan,30.149936431729905,NH-temperate,Dry,3
+Panama,Panama,8.413811527471434,Tropics,Tropical,2
+Paraguay,Paraguay,-23.36973510240756,Tropics,Temperate,2
+Peru,Peru,-9.064443261150595,Tropics,Dry,1
+Philippines,Philippines,7.693345432930354,Tropics,Tropical,1
+Poland,Poland,51.81741898974869,NH-temperate,Continental,3
+Qatar,Qatar,25.36365237306845,NH-temperate,Dry,1
+Republic of Ireland,Republic of Ireland,53.37014388691204,NH-temperate,Temperate,3
+Russia,Russia,54.90019005435877,NH-temperate,Continental,3
+Saudi Arabia,Saudi Arabia,24.001762622289803,NH-temperate,Dry,1
+Senegal,Senegal,14.488578058595497,Tropics,Dry,1
+Singapore,Singapore,1.364549037742463,Tropics,Tropical,1
+Slovakia,Slovakia,48.66501508676331,NH-temperate,Continental,3
+Slovenia,Slovenia,46.1502062234156,NH-temperate,Temperate,3
+South Africa,South Africa,-28.288659636572643,SH-temperate,Temperate,2
+South Korea,South Korea,36.430703975279954,NH-temperate,Continental,3
+Spain,Spain,39.78718479927047,NH-temperate,Temperate,3
+Sri Lanka,Sri Lanka,7.878892182188474,Tropics,Tropical,1
+Sweden,Sweden,61.428595254439465,NH-temperate,Continental,3
+Thailand,Thailand,12.931423220774285,Tropics,Tropical,1
+Togo,Togo,8.634473088020133,Tropics,Tropical,1
+Turkey,Turkey,38.89121144017127,NH-temperate,Temperate,3
+USA,Alabama,32.59641325038621,NH-temperate,Temperate,3
+USA,Arizona,34.1167274285458,NH-temperate,Dry,3
+USA,Arkansas,34.73583169858449,NH-temperate,Temperate,3
+USA,California,37.12674166782042,NH-temperate,Temperate,3
+USA,Colorado,38.98426753948768,NH-temperate,Dry,3
+USA,Connecticut,41.53210724566019,NH-temperate,Continental,3
+USA,Florida,28.023891374746185,NH-temperate,Temperate,3
+USA,Georgia,32.647818895998725,NH-temperate,Temperate,3
+USA,Hawaii,19.593685764474245,Tropics,Tropical,1
+USA,Illinois,39.70005208583001,NH-temperate,Continental,3
+USA,Indiana,39.718735693827085,NH-temperate,Continental,3
+USA,Iowa,41.92860441799796,NH-temperate,Continental,3
+USA,Kansas,38.45302864780519,NH-temperate,Continental,3
+USA,Kentucky,37.812687108353714,NH-temperate,Temperate,3
+USA,Louisiana,30.947159784111307,NH-temperate,Temperate,3
+USA,Maryland,38.81931481747979,NH-temperate,Temperate,3
+USA,Massachusetts,42.19025126265726,NH-temperate,Continental,3
+USA,Michigan,44.91939746021547,NH-temperate,Continental,3
+USA,Minnesota,46.35487300346046,NH-temperate,Continental,3
+USA,Mississippi,32.561014630267884,NH-temperate,Temperate,3
+USA,Missouri,38.265530566486525,NH-temperate,Continental,3
+USA,Montana,46.63911516305128,NH-temperate,Continental,3
+USA,Nebraska,41.48639296693028,NH-temperate,Continental,3
+USA,New Mexico,34.126569675463934,NH-temperate,Dry,3
+USA,New York,42.86918109293231,NH-temperate,Temperate,3
+USA,North Carolina,35.22714345974323,NH-temperate,Temperate,3
+USA,Ohio,40.3299964346698,NH-temperate,Continental,3
+USA,Oklahoma,35.25707680079825,NH-temperate,Temperate,3
+USA,Oregon,44.06653000504374,NH-temperate,Temperate,3
+USA,Pennsylvania,41.114957650661374,NH-temperate,Continental,3
+USA,South Carolina,33.609708407944304,NH-temperate,Temperate,3
+USA,South Dakota,44.20467422906199,NH-temperate,Continental,3
+USA,Tennessee,35.82305028444142,NH-temperate,Temperate,3
+USA,Texas,31.023673443634863,NH-temperate,Temperate,3
+USA,Utah,39.437268961330126,NH-temperate,Continental,3
+USA,Vermont,43.85911034820012,NH-temperate,Continental,3
+USA,Virginia,37.98139586504619,NH-temperate,Temperate,3
+USA,Washington,47.25324012022895,NH-temperate,Temperate,3
+USA,West Virginia,38.90869533139012,NH-temperate,Temperate,3
+USA,Wisconsin,44.85331187361817,NH-temperate,Continental,3
+Uganda,Uganda,1.362391276025691,Tropics,Tropical,1
+Ukraine,Ukraine,48.66501508676331,NH-temperate,Continental,3
+United Kingdom,England,52.78699862961649,NH-temperate,Temperate,3
+United Kingdom,Northern Ireland,54.63726042599418,NH-temperate,Temperate,3
+United Kingdom,Scotland,56.598882650205255,NH-temperate,Temperate,3
+United Kingdom,Wales,52.35781024440127,NH-temperate,Temperate,3
+United Republic of Tanzania,United Republic of Tanzania,-6.330552962892176,Tropics,Tropical,1
+Venezuela,Venezuela,6.397504627320608,Tropics,Tropical,1
+Vietnam,Vietnam,15.82713603025942,Tropics,Tropical,1
+Zambia,Zambia,-13.08204267860498,Tropics,Temperate,1
+Brazil,Brazil Amazon Humid Tropical (Af/Am),-3.907917422253917,Tropics,Tropical,2
+Brazil,Brazil Central Tropical Savanna (Aw),-13.144246111590745,Tropics,Tropical,2
+Brazil,Brazil Northeast Coast (AL+SE+PB+PE+RN),-8.221486474422074,Tropics,Tropical,2

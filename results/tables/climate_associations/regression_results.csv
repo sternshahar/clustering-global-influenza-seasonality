@@ -1,0 +1,26 @@
+row_type,model,estimator,n,parameters,ordinary_loglik_at_penalized_fit,AIC_evaluated_at_penalized_fit,latitude_center_degrees,converged,term,contrast,estimate,se,ci_low,ci_high
+model,latitude,Firth-type bias reduction,176,4,-41.76088624133445,91.5217724826689,22.56180317579867,True,,,,,,
+model,latitude_and_climate,Firth-type bias reduction,176,10,-42.40489441330553,104.80978882661105,22.56180317579867,True,,,,,,
+model,koppen_only,Firth-type bias reduction,176,8,-108.05844557326493,232.11689114652987,22.56180317579867,True,,,,,,
+coefficient,latitude,,,,,,,,Intercept,Cluster 2 vs Cluster 1,-2.8542529780730264,0.5948112587344211,-4.020061631987177,-1.6884443241588754
+coefficient,latitude,,,,,,,,Intercept,Cluster 3 vs Cluster 1,-2.9996345166401692,1.145009563037753,-5.243812039849896,-0.7554569934304425
+coefficient,latitude,,,,,,,,Latitude per 10 degrees,Cluster 2 vs Cluster 1,-0.970929904637773,0.19416834234461747,-1.3514928655728988,-0.5903669437026471
+coefficient,latitude,,,,,,,,Latitude per 10 degrees,Cluster 3 vs Cluster 1,5.963016471962394,1.745965161872772,2.5409876094375883,9.3850453344872
+coefficient,latitude_and_climate,,,,,,,,Intercept,Cluster 2 vs Cluster 1,-2.284439400627424,0.9301119621791093,-4.10742536246784,-0.4614534387870082
+coefficient,latitude_and_climate,,,,,,,,Intercept,Cluster 3 vs Cluster 1,-2.2909401166905994,1.1164853016489924,-4.479211114451765,-0.10266911892943353
+coefficient,latitude_and_climate,,,,,,,,Latitude per 10 degrees,Cluster 2 vs Cluster 1,-0.8845344368928487,0.19889751594792476,-1.274366407840207,-0.4947024659454903
+coefficient,latitude_and_climate,,,,,,,,Latitude per 10 degrees,Cluster 3 vs Cluster 1,5.200574353997552,1.503574296701926,2.2536228611364577,8.147525846858645
+coefficient,latitude_and_climate,,,,,,,,Tropical vs Temperate,Cluster 2 vs Cluster 1,-0.3128524302879243,0.7611931332297954,-1.8047635684655272,1.1790587078896786
+coefficient,latitude_and_climate,,,,,,,,Tropical vs Temperate,Cluster 3 vs Cluster 1,1.3105349303309144,2.207934501666856,-3.0169372072940632,5.638007067955892
+coefficient,latitude_and_climate,,,,,,,,Dry vs Temperate,Cluster 2 vs Cluster 1,-1.3727753067801909,1.349460318129274,-4.017668949742115,1.2721183361817334
+coefficient,latitude_and_climate,,,,,,,,Dry vs Temperate,Cluster 3 vs Cluster 1,-0.7838450106074921,1.128059089443894,-2.9948002157903044,1.4271101945753202
+coefficient,latitude_and_climate,,,,,,,,Continental vs Temperate,Cluster 2 vs Cluster 1,3.415086180076014,2.5730323145626324,-1.627964527303421,8.45813688745545
+coefficient,latitude_and_climate,,,,,,,,Continental vs Temperate,Cluster 3 vs Cluster 1,-2.2702025866675157,2.246626543505258,-6.6735097333822555,2.133104560047224
+coefficient,koppen_only,,,,,,,,Intercept,Cluster 2 vs Cluster 1,0.6109090159303255,0.4076197251014641,-0.18801097095844044,1.4098290028190914
+coefficient,koppen_only,,,,,,,,Intercept,Cluster 3 vs Cluster 1,1.4250088039899012,0.3655037390374079,0.708634633611187,2.1413829743686152
+coefficient,koppen_only,,,,,,,,Tropical vs Temperate,Cluster 2 vs Cluster 1,-1.2252753211212726,0.5124375166790729,-2.2296344060616553,-0.22091623618089007
+coefficient,koppen_only,,,,,,,,Tropical vs Temperate,Cluster 3 vs Cluster 1,-5.535882533336309,1.494210868680811,-8.464482044359427,-2.607283022313192
+coefficient,koppen_only,,,,,,,,Dry vs Temperate,Cluster 2 vs Cluster 1,-2.556819168372344,0.9940870104950102,-4.505193921810187,-0.6084444149345016
+coefficient,koppen_only,,,,,,,,Dry vs Temperate,Cluster 3 vs Cluster 1,-1.636317885727705,0.6027311669110711,-2.8176492745513952,-0.4549864969040145
+coefficient,koppen_only,,,,,,,,Continental vs Temperate,Cluster 2 vs Cluster 1,-0.6109086309973943,2.0728214385804478,-4.673564029043283,3.451746767048495
+coefficient,koppen_only,,,,,,,,Continental vs Temperate,Cluster 3 vs Cluster 1,3.1075909047134385,1.4903078397815335,0.1866411898238649,6.028540619603012

@@ -1,0 +1,9 @@
+data_representation,linkage,distance_metric,k,n,cluster_sizes,silhouette,calinski_harabasz,davies_bouldin
+28 standardized features,Ward linkage,euclidean,2,176,88 / 88,0.30735917159226134,75.79492239388004,1.3852836819984784
+28 standardized features,Ward linkage,euclidean,3,176,57 / 31 / 88,0.31215398913376924,53.42682858304091,1.9080954467137807
+28 standardized features,Average linkage,cosine,2,176,81 / 95,0.48658299155899915,72.44776409794181,1.450416784752385
+28 standardized features,Average linkage,cosine,3,176,67 / 14 / 95,0.3870847067141469,45.1759168756423,1.768299309578592
+Raw log weekly time series,Average linkage,Shared-week RMS with dispersion correction,2,176,174 / 2,0.6935224867424927,NA,NA
+Raw log weekly time series,Average linkage,Shared-week RMS with dispersion correction,3,176,2 / 166 / 8,0.5525512629214563,NA,NA
+Raw log weekly time series,Complete linkage,Shared-week RMS with dispersion correction,2,176,173 / 3,0.689000250137352,NA,NA
+Raw log weekly time series,Complete linkage,Shared-week RMS with dispersion correction,3,176,23 / 3 / 150,0.4527011533842816,NA,NA

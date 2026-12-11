@@ -1,0 +1,177 @@
+country,location,kmeans_k2,kmeans_k3,kmeans_k4,kmeans_k5,kmeans_k6,kmeans_k7,ward_k2,ward_k3,ward_k4,ward_k5,ward_k6,ward_k7,average_k2,average_k3,average_k4,average_k5,average_k6,average_k7
+Afghanistan,Afghanistan,2,3,4,3,5,4,2,3,4,5,6,7,2,3,4,4,5,6
+Argentina,Argentina,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Armenia,Armenia,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Australia,New South Wales,1,2,3,4,4,5,1,2,3,4,5,6,2,3,3,3,4,5
+Australia,Northern Territory,1,2,3,4,4,5,1,1,1,1,1,1,2,3,3,3,4,5
+Australia,Queensland-Central,1,2,3,4,4,1,1,2,3,4,5,5,2,1,1,1,2,2
+Australia,Queensland-South,1,2,3,4,4,1,1,2,3,4,5,5,2,1,1,1,2,2
+Australia,Queensland-Tropics,1,2,3,4,4,1,1,2,3,4,5,5,2,1,1,1,2,2
+Australia,South Australia,1,2,3,4,4,5,1,2,3,4,5,6,2,3,3,3,4,5
+Australia,Tasmania,1,2,3,4,4,5,1,2,3,4,5,6,2,3,3,3,4,5
+Australia,Victoria,1,2,3,4,4,5,1,2,3,4,5,6,2,3,3,3,4,5
+Australia,Western Australia,1,2,3,4,4,5,1,2,3,4,5,6,2,3,3,3,4,5
+Austria,Austria,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Bahrain,Bahrain,1,1,1,3,3,4,1,1,1,2,4,4,2,3,4,4,5,6
+Bangladesh,Bangladesh,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Belarus,Belarus,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Bhutan,Bhutan,1,1,1,1,1,2,1,1,1,2,2,2,2,3,4,4,1,1
+Bolivia,Bolivia,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Brazil,Bahia,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Brazil,Espírito Santo,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Brazil,Mato Grosso + Mato Grosso do Sul,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Brazil,Minas Gerais,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Brazil,Paraná,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Brazil,Rio Grande do Sul,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Brazil,Rio de Janeiro,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Brazil,Santa Catarina,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Brazil,São Paulo,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Burkina Faso,Burkina Faso,1,1,1,3,3,4,1,1,1,2,2,2,2,3,4,4,5,6
+Cambodia,Cambodia,1,2,3,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Cameroon,Cameroon,1,1,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Canada,Alberta (AB),2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Canada,British Columbia (BC),2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Canada,Canada Northern Territories (YT+NT+NU),2,3,4,3,6,4,2,3,4,5,6,7,2,3,4,4,5,6
+Canada,Manitoba (MB),2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Canada,Northern Ontario,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Canada,Nova scotia,2,3,4,5,5,7,2,3,4,5,6,7,2,3,4,4,5,6
+Canada,Saskatchewan (SK),2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Canada,london,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Canada,montreal,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Canada,new brunswic,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Canada,newfoundland,2,3,4,5,5,7,2,3,4,5,6,7,2,3,4,4,5,6
+Canada,ottawa,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Canada,region nord est quebec,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Canada,toronto,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Central African Republic,Central African Republic,1,2,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Chile,Chile Desert North (BWk/BSk),1,2,2,2,4,3,1,2,3,4,5,5,2,3,4,4,1,1
+Chile,Chile Mediterranean Central (Csb/Csa),1,2,3,4,4,3,1,2,3,4,5,5,2,3,4,4,1,1
+Chile,Chile Temperate South (Cfb/ET),1,2,3,4,4,3,1,2,3,4,5,5,2,3,4,4,1,1
+China,North China,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+China,South China,1,1,4,3,3,4,1,1,1,2,4,4,2,3,4,4,5,4
+"China, Hong Kong SAR","China, Hong Kong SAR",1,1,2,2,3,2,1,1,1,2,2,2,2,3,4,4,1,1
+Colombia,Colombia,1,1,1,1,1,2,1,1,1,2,2,2,2,3,4,4,1,1
+Costa Rica,Costa Rica,1,1,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Cuba,Cuba,1,1,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Côte d’Ivoire,Côte d’Ivoire,1,1,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Democratic Republic of the Congo,Democratic Republic of the Congo,1,1,1,3,3,4,1,1,1,2,2,2,2,3,4,4,5,6
+Denmark,Denmark,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Dominican Republic,Dominican Republic,1,1,1,1,1,2,1,1,1,2,2,2,2,3,4,4,1,1
+Ecuador,Ecuador,1,1,1,3,3,4,1,1,1,2,2,2,2,3,4,4,1,1
+Egypt,Egypt,1,1,4,3,3,4,1,1,1,2,4,4,2,3,4,4,5,6
+El Salvador,El Salvador,1,2,2,1,1,1,1,2,2,3,3,3,2,3,4,4,1,1
+Estonia,Estonia,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Ethiopia,Ethiopia,1,1,1,3,3,4,1,1,1,2,4,4,2,3,4,4,5,6
+Finland,Finland,2,3,4,3,3,4,1,1,1,2,4,4,2,3,4,5,6,7
+France,France,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+French Guiana,French Guiana,1,1,2,3,3,4,1,1,1,2,2,2,2,3,4,4,1,1
+Georgia,Georgia,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Germany,Germany,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Ghana,Ghana,1,1,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Guatemala,Guatemala,1,1,1,3,3,4,1,1,1,2,2,2,2,3,4,4,5,6
+Haiti,Haiti,1,1,1,1,1,2,1,2,2,3,3,3,2,3,4,4,1,1
+Honduras,Honduras,1,1,1,1,1,2,1,1,1,1,1,1,2,3,4,4,1,1
+Iceland,Iceland,2,3,4,5,5,7,2,3,4,5,6,7,2,3,4,4,5,6
+India,India,1,1,1,1,1,2,1,1,1,2,2,2,2,3,4,4,1,1
+Indonesia,Indonesia,1,1,1,3,3,4,1,1,1,2,4,4,2,3,4,4,5,6
+Iran,Iran,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Iraq,Iraq,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Israel,Israel,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Jamaica,Jamaica,1,1,1,3,3,4,1,1,1,2,2,2,2,3,4,4,5,6
+Japan,Japan1,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Japan,Japan2,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Jordan,Jordan,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Kazakhstan,Kazakhstan,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Kenya,Kenya,1,1,1,1,1,2,1,1,1,1,1,1,2,3,4,4,1,1
+Laos,Laos,1,1,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Lebanon,Lebanon,2,3,4,3,5,4,2,3,4,5,6,7,2,3,4,4,5,6
+Madagascar,Madagascar,1,1,1,1,1,2,1,1,1,2,2,2,2,3,4,4,1,1
+Malaysia,Malaysia,1,1,1,1,1,2,1,1,1,2,2,2,2,3,4,4,1,1
+Mali,Mali,1,1,1,1,1,1,1,1,1,2,2,2,1,2,2,2,3,3
+Mauritius,Mauritius,1,1,1,1,1,2,1,1,1,2,2,2,2,3,4,4,1,1
+Mexico,Mexico,2,3,4,3,3,4,1,1,1,2,4,4,2,3,4,4,5,6
+Mongolia,Mongolia,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Morocco,Morocco,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Nepal,Nepal,1,1,1,1,1,2,1,1,1,2,2,2,1,2,2,2,3,3
+Netherlands,Netherlands,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+New Caledonia,New Caledonia,1,1,1,1,1,2,1,1,1,2,2,2,2,3,4,4,1,1
+Nicaragua,Nicaragua,1,2,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Niger,Niger,1,1,1,3,3,4,1,1,1,2,2,2,2,3,4,4,5,6
+Nigeria,Nigeria,1,1,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Norway,Norway,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Oman,Oman,1,1,1,3,3,4,1,1,1,2,4,4,2,3,4,4,5,6
+Pakistan,Pakistan,2,3,4,3,3,4,1,1,1,2,2,2,2,3,4,4,5,6
+Panama,Panama,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Paraguay,Paraguay,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Peru,Peru,1,1,1,1,1,2,1,1,1,2,2,2,2,3,4,4,1,1
+Philippines,Philippines,1,1,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Poland,Poland,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Qatar,Qatar,1,1,3,3,3,4,1,1,1,2,4,4,2,3,4,4,5,6
+Republic of Ireland,Republic of Ireland,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Russia,Russia,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Saudi Arabia,Saudi Arabia,1,1,3,3,3,4,1,1,1,2,4,4,2,3,4,4,5,6
+Senegal,Senegal,1,1,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Singapore,Singapore,1,1,1,1,1,2,1,1,1,2,2,2,2,3,4,4,1,1
+Slovakia,Slovakia,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+Slovenia,Slovenia,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+South Africa,South Africa,1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+South Korea,South Korea,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Spain,Spain,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Sri Lanka,Sri Lanka,1,1,1,1,1,2,1,1,1,2,2,2,2,3,4,4,1,1
+Sweden,Sweden,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Thailand,Thailand,1,1,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Togo,Togo,1,1,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Turkey,Turkey,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Alabama,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Arizona,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Arkansas,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+USA,California,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Colorado,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Connecticut,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Florida,2,3,4,3,3,4,1,1,1,2,4,4,2,3,4,4,5,6
+USA,Georgia,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Hawaii,1,1,4,3,3,4,1,1,1,2,4,4,2,3,4,4,5,6
+USA,Illinois,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Indiana,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Iowa,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Kansas,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Kentucky,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Louisiana,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Maryland,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Massachusetts,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Michigan,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Minnesota,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Mississippi,2,3,4,3,6,4,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Missouri,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Montana,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Nebraska,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,New Mexico,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,New York,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,North Carolina,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Ohio,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Oklahoma,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Oregon,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Pennsylvania,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,South Carolina,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,South Dakota,2,3,4,5,5,6,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Tennessee,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Texas,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Utah,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Vermont,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Virginia,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Washington,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,West Virginia,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+USA,Wisconsin,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+Uganda,Uganda,1,1,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Ukraine,Ukraine,2,3,4,5,5,7,2,3,4,5,6,7,2,3,4,4,5,6
+United Kingdom,England,2,3,4,3,3,4,1,1,1,2,4,4,2,3,4,4,5,6
+United Kingdom,Northern Ireland,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+United Kingdom,Scotland,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+United Kingdom,Wales,2,3,4,5,6,7,2,3,4,5,6,7,2,3,4,4,5,6
+United Republic of Tanzania,United Republic of Tanzania,1,1,1,3,3,4,1,1,1,2,2,2,2,3,4,4,5,6
+Venezuela,Venezuela,1,1,1,1,1,2,1,1,1,2,2,2,2,3,4,4,1,1
+Vietnam,Vietnam,1,1,1,1,1,2,1,1,1,2,2,2,2,3,4,4,1,1
+Zambia,Zambia,1,1,1,1,1,1,1,1,1,1,1,1,2,3,4,4,1,1
+Brazil,Brazil Amazon Humid Tropical (Af/Am),2,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Brazil,Brazil Central Tropical Savanna (Aw),1,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1
+Brazil,Brazil Northeast Coast (AL+SE+PB+PE+RN),2,2,2,2,2,3,1,2,2,3,3,3,2,3,4,4,1,1

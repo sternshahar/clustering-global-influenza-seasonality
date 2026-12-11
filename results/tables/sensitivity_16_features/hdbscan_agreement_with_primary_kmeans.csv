@@ -1,0 +1,7 @@
+min_cluster_size,min_samples,reference,n_shared_including_noise,n_assigned_shared,ARI_noise_excluded
+5,3,Primary 28-feature k-means k=2,176,17,0.0
+5,3,Primary 28-feature k-means k=3,176,17,0.0
+10,3,Primary 28-feature k-means k=2,176,0,
+10,3,Primary 28-feature k-means k=3,176,0,
+15,3,Primary 28-feature k-means k=2,176,0,
+15,3,Primary 28-feature k-means k=3,176,0,

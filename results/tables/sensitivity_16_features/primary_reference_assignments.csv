@@ -1,0 +1,177 @@
+country,location,kmeans_k2,kmeans_k3,ward_k2,ward_k3,average_k2,average_k3
+Afghanistan,Afghanistan,2,3,2,3,2,3
+Argentina,Argentina,1,2,1,2,2,3
+Armenia,Armenia,2,3,2,3,2,3
+Australia,New South Wales,1,2,1,2,2,3
+Australia,Northern Territory,1,2,1,1,2,3
+Australia,Queensland-Central,1,2,1,2,2,1
+Australia,Queensland-South,1,2,1,2,2,1
+Australia,Queensland-Tropics,1,2,1,2,2,1
+Australia,South Australia,1,2,1,2,2,3
+Australia,Tasmania,1,2,1,2,2,3
+Australia,Victoria,1,2,1,2,2,3
+Australia,Western Australia,1,2,1,2,2,3
+Austria,Austria,2,3,2,3,2,3
+Bahrain,Bahrain,1,1,1,1,2,3
+Bangladesh,Bangladesh,1,2,1,2,2,3
+Belarus,Belarus,2,3,2,3,2,3
+Bhutan,Bhutan,1,1,1,1,2,3
+Bolivia,Bolivia,1,2,1,2,2,3
+Brazil,Bahia,1,2,1,2,2,3
+Brazil,Espírito Santo,1,2,1,2,2,3
+Brazil,Mato Grosso + Mato Grosso do Sul,1,2,1,2,2,3
+Brazil,Minas Gerais,1,2,1,2,2,3
+Brazil,Paraná,1,2,1,2,2,3
+Brazil,Rio Grande do Sul,1,2,1,2,2,3
+Brazil,Rio de Janeiro,1,2,1,2,2,3
+Brazil,Santa Catarina,1,2,1,2,2,3
+Brazil,São Paulo,1,2,1,2,2,3
+Burkina Faso,Burkina Faso,1,1,1,1,2,3
+Cambodia,Cambodia,1,2,1,1,2,3
+Cameroon,Cameroon,1,1,1,1,2,3
+Canada,Alberta (AB),2,3,2,3,2,3
+Canada,British Columbia (BC),2,3,2,3,2,3
+Canada,Canada Northern Territories (YT+NT+NU),2,3,2,3,2,3
+Canada,Manitoba (MB),2,3,2,3,2,3
+Canada,Northern Ontario,2,3,2,3,2,3
+Canada,Nova scotia,2,3,2,3,2,3
+Canada,Saskatchewan (SK),2,3,2,3,2,3
+Canada,london,2,3,2,3,2,3
+Canada,montreal,2,3,2,3,2,3
+Canada,new brunswic,2,3,2,3,2,3
+Canada,newfoundland,2,3,2,3,2,3
+Canada,ottawa,2,3,2,3,2,3
+Canada,region nord est quebec,2,3,2,3,2,3
+Canada,toronto,2,3,2,3,2,3
+Central African Republic,Central African Republic,1,2,1,1,2,3
+Chile,Chile Desert North (BWk/BSk),1,2,1,2,2,3
+Chile,Chile Mediterranean Central (Csb/Csa),1,2,1,2,2,3
+Chile,Chile Temperate South (Cfb/ET),1,2,1,2,2,3
+China,North China,2,3,2,3,2,3
+China,South China,1,1,1,1,2,3
+"China, Hong Kong SAR","China, Hong Kong SAR",1,1,1,1,2,3
+Colombia,Colombia,1,1,1,1,2,3
+Costa Rica,Costa Rica,1,1,1,1,2,3
+Cuba,Cuba,1,1,1,1,2,3
+Côte d’Ivoire,Côte d’Ivoire,1,1,1,1,2,3
+Democratic Republic of the Congo,Democratic Republic of the Congo,1,1,1,1,2,3
+Denmark,Denmark,2,3,2,3,2,3
+Dominican Republic,Dominican Republic,1,1,1,1,2,3
+Ecuador,Ecuador,1,1,1,1,2,3
+Egypt,Egypt,1,1,1,1,2,3
+El Salvador,El Salvador,1,2,1,2,2,3
+Estonia,Estonia,2,3,2,3,2,3
+Ethiopia,Ethiopia,1,1,1,1,2,3
+Finland,Finland,2,3,1,1,2,3
+France,France,2,3,2,3,2,3
+French Guiana,French Guiana,1,1,1,1,2,3
+Georgia,Georgia,2,3,2,3,2,3
+Germany,Germany,2,3,2,3,2,3
+Ghana,Ghana,1,1,1,1,2,3
+Guatemala,Guatemala,1,1,1,1,2,3
+Haiti,Haiti,1,1,1,2,2,3
+Honduras,Honduras,1,1,1,1,2,3
+Iceland,Iceland,2,3,2,3,2,3
+India,India,1,1,1,1,2,3
+Indonesia,Indonesia,1,1,1,1,2,3
+Iran,Iran,2,3,2,3,2,3
+Iraq,Iraq,2,3,2,3,2,3
+Israel,Israel,2,3,2,3,2,3
+Jamaica,Jamaica,1,1,1,1,2,3
+Japan,Japan1,2,3,2,3,2,3
+Japan,Japan2,2,3,2,3,2,3
+Jordan,Jordan,2,3,2,3,2,3
+Kazakhstan,Kazakhstan,2,3,2,3,2,3
+Kenya,Kenya,1,1,1,1,2,3
+Laos,Laos,1,1,1,1,2,3
+Lebanon,Lebanon,2,3,2,3,2,3
+Madagascar,Madagascar,1,1,1,1,2,3
+Malaysia,Malaysia,1,1,1,1,2,3
+Mali,Mali,1,1,1,1,1,2
+Mauritius,Mauritius,1,1,1,1,2,3
+Mexico,Mexico,2,3,1,1,2,3
+Mongolia,Mongolia,2,3,2,3,2,3
+Morocco,Morocco,2,3,2,3,2,3
+Nepal,Nepal,1,1,1,1,1,2
+Netherlands,Netherlands,2,3,2,3,2,3
+New Caledonia,New Caledonia,1,1,1,1,2,3
+Nicaragua,Nicaragua,1,2,1,1,2,3
+Niger,Niger,1,1,1,1,2,3
+Nigeria,Nigeria,1,1,1,1,2,3
+Norway,Norway,2,3,2,3,2,3
+Oman,Oman,1,1,1,1,2,3
+Pakistan,Pakistan,2,3,1,1,2,3
+Panama,Panama,1,2,1,2,2,3
+Paraguay,Paraguay,1,2,1,2,2,3
+Peru,Peru,1,1,1,1,2,3
+Philippines,Philippines,1,1,1,1,2,3
+Poland,Poland,2,3,2,3,2,3
+Qatar,Qatar,1,1,1,1,2,3
+Republic of Ireland,Republic of Ireland,2,3,2,3,2,3
+Russia,Russia,2,3,2,3,2,3
+Saudi Arabia,Saudi Arabia,1,1,1,1,2,3
+Senegal,Senegal,1,1,1,1,2,3
+Singapore,Singapore,1,1,1,1,2,3
+Slovakia,Slovakia,2,3,2,3,2,3
+Slovenia,Slovenia,2,3,2,3,2,3
+South Africa,South Africa,1,2,1,2,2,3
+South Korea,South Korea,2,3,2,3,2,3
+Spain,Spain,2,3,2,3,2,3
+Sri Lanka,Sri Lanka,1,1,1,1,2,3
+Sweden,Sweden,2,3,2,3,2,3
+Thailand,Thailand,1,1,1,1,2,3
+Togo,Togo,1,1,1,1,2,3
+Turkey,Turkey,2,3,2,3,2,3
+USA,Alabama,2,3,2,3,2,3
+USA,Arizona,2,3,2,3,2,3
+USA,Arkansas,2,3,2,3,2,3
+USA,California,2,3,2,3,2,3
+USA,Colorado,2,3,2,3,2,3
+USA,Connecticut,2,3,2,3,2,3
+USA,Florida,2,3,1,1,2,3
+USA,Georgia,2,3,2,3,2,3
+USA,Hawaii,1,1,1,1,2,3
+USA,Illinois,2,3,2,3,2,3
+USA,Indiana,2,3,2,3,2,3
+USA,Iowa,2,3,2,3,2,3
+USA,Kansas,2,3,2,3,2,3
+USA,Kentucky,2,3,2,3,2,3
+USA,Louisiana,2,3,2,3,2,3
+USA,Maryland,2,3,2,3,2,3
+USA,Massachusetts,2,3,2,3,2,3
+USA,Michigan,2,3,2,3,2,3
+USA,Minnesota,2,3,2,3,2,3
+USA,Mississippi,2,3,2,3,2,3
+USA,Missouri,2,3,2,3,2,3
+USA,Montana,2,3,2,3,2,3
+USA,Nebraska,2,3,2,3,2,3
+USA,New Mexico,2,3,2,3,2,3
+USA,New York,2,3,2,3,2,3
+USA,North Carolina,2,3,2,3,2,3
+USA,Ohio,2,3,2,3,2,3
+USA,Oklahoma,2,3,2,3,2,3
+USA,Oregon,2,3,2,3,2,3
+USA,Pennsylvania,2,3,2,3,2,3
+USA,South Carolina,2,3,2,3,2,3
+USA,South Dakota,2,3,2,3,2,3
+USA,Tennessee,2,3,2,3,2,3
+USA,Texas,2,3,2,3,2,3
+USA,Utah,2,3,2,3,2,3
+USA,Vermont,2,3,2,3,2,3
+USA,Virginia,2,3,2,3,2,3
+USA,Washington,2,3,2,3,2,3
+USA,West Virginia,2,3,2,3,2,3
+USA,Wisconsin,2,3,2,3,2,3
+Uganda,Uganda,1,1,1,1,2,3
+Ukraine,Ukraine,2,3,2,3,2,3
+United Kingdom,England,2,3,1,1,2,3
+United Kingdom,Northern Ireland,2,3,2,3,2,3
+United Kingdom,Scotland,2,3,2,3,2,3
+United Kingdom,Wales,2,3,2,3,2,3
+United Republic of Tanzania,United Republic of Tanzania,1,1,1,1,2,3
+Venezuela,Venezuela,1,1,1,1,2,3
+Vietnam,Vietnam,1,1,1,1,2,3
+Zambia,Zambia,1,1,1,1,2,3
+Brazil,Brazil Amazon Humid Tropical (Af/Am),2,2,1,2,2,3
+Brazil,Brazil Central Tropical Savanna (Aw),1,2,1,2,2,3
+Brazil,Brazil Northeast Coast (AL+SE+PB+PE+RN),2,2,1,2,2,3

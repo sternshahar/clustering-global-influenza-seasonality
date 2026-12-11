@@ -1,0 +1,9 @@
+analysis,method,k,n_shared,ARI_vs_primary_kmeans,ARI_vs_primary_same_method
+primary,kmeans,2,176,1.0,1.0
+primary,kmeans,3,176,1.0,1.0
+primary,ward,2,176,0.8463642064407925,1.0
+primary,ward,3,176,0.85076050706576,1.0
+primary,average,2,176,0.004187787874553358,1.0
+primary,average,3,176,0.03246708635467014,1.0
+primary,average_cosine,2,176,0.7444154766467687,1.0
+primary,average_cosine,3,176,0.6478042035316777,1.0

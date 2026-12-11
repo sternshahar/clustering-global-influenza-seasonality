@@ -1,0 +1,182 @@
+country,location,sample_membership
+Afghanistan,Afghanistan,both
+Argentina,Argentina,both
+Armenia,Armenia,both
+Australia,New South Wales,both
+Australia,Northern Territory,both
+Australia,Queensland-Central,both
+Australia,Queensland-South,both
+Australia,Queensland-Tropics,both
+Australia,South Australia,both
+Australia,Tasmania,both
+Australia,Victoria,both
+Australia,Western Australia,both
+Austria,Austria,primary_only
+Bahrain,Bahrain,both
+Bangladesh,Bangladesh,both
+Belarus,Belarus,both
+Bhutan,Bhutan,both
+Bolivia,Bolivia,both
+Brazil,Bahia,primary_only
+Brazil,Brazil Amazon Humid Tropical (Af/Am),both
+Brazil,Brazil Central Tropical Savanna (Aw),both
+Brazil,Brazil Northeast Coast (AL+SE+PB+PE+RN),both
+Brazil,Ceará,shifted_only
+Brazil,Espírito Santo,primary_only
+Brazil,Mato Grosso + Mato Grosso do Sul,both
+Brazil,Minas Gerais,both
+Brazil,Paraná,both
+Brazil,Rio Grande do Sul,both
+Brazil,Rio de Janeiro,both
+Brazil,Santa Catarina,both
+Brazil,São Paulo,both
+Bulgaria,Bulgaria,shifted_only
+Burkina Faso,Burkina Faso,both
+Cambodia,Cambodia,both
+Cameroon,Cameroon,both
+Canada,Alberta (AB),both
+Canada,British Columbia (BC),both
+Canada,Canada Northern Territories (YT+NT+NU),primary_only
+Canada,Manitoba (MB),both
+Canada,Northern Ontario,both
+Canada,Nova scotia,both
+Canada,Saskatchewan (SK),both
+Canada,london,both
+Canada,montreal,both
+Canada,new brunswic,both
+Canada,newfoundland,both
+Canada,ottawa,both
+Canada,region nord est quebec,both
+Canada,toronto,both
+Central African Republic,Central African Republic,both
+Chile,Chile Desert North (BWk/BSk),both
+Chile,Chile Mediterranean Central (Csb/Csa),both
+Chile,Chile Temperate South (Cfb/ET),both
+China,North China,both
+China,South China,both
+"China, Hong Kong SAR","China, Hong Kong SAR",both
+Colombia,Colombia,both
+Costa Rica,Costa Rica,both
+Cuba,Cuba,both
+Côte d’Ivoire,Côte d’Ivoire,both
+Democratic Republic of the Congo,Democratic Republic of the Congo,both
+Denmark,Denmark,both
+Dominican Republic,Dominican Republic,both
+Ecuador,Ecuador,both
+Egypt,Egypt,both
+El Salvador,El Salvador,both
+Estonia,Estonia,both
+Ethiopia,Ethiopia,both
+Finland,Finland,both
+France,France,both
+French Guiana,French Guiana,primary_only
+Georgia,Georgia,both
+Germany,Germany,both
+Ghana,Ghana,both
+Guatemala,Guatemala,both
+Haiti,Haiti,primary_only
+Honduras,Honduras,both
+Iceland,Iceland,both
+India,India,both
+Indonesia,Indonesia,both
+Iran,Iran,both
+Iraq,Iraq,both
+Israel,Israel,both
+Jamaica,Jamaica,both
+Japan,Japan1,both
+Japan,Japan2,both
+Jordan,Jordan,both
+Kazakhstan,Kazakhstan,both
+Kenya,Kenya,both
+Kyrgyzstan,Kyrgyzstan,shifted_only
+Laos,Laos,both
+Lebanon,Lebanon,both
+Madagascar,Madagascar,both
+Malaysia,Malaysia,both
+Maldives,Maldives,shifted_only
+Mali,Mali,both
+Mauritius,Mauritius,primary_only
+Mexico,Mexico,both
+Mongolia,Mongolia,both
+Morocco,Morocco,primary_only
+Nepal,Nepal,both
+Netherlands,Netherlands,both
+New Caledonia,New Caledonia,both
+New Zealand,New Zealand,shifted_only
+Nicaragua,Nicaragua,both
+Niger,Niger,primary_only
+Nigeria,Nigeria,both
+Norway,Norway,both
+Oman,Oman,both
+Pakistan,Pakistan,both
+Panama,Panama,both
+Paraguay,Paraguay,both
+Peru,Peru,both
+Philippines,Philippines,both
+Poland,Poland,both
+Qatar,Qatar,both
+Republic of Ireland,Republic of Ireland,both
+Russia,Russia,both
+Saudi Arabia,Saudi Arabia,primary_only
+Senegal,Senegal,both
+Singapore,Singapore,both
+Slovakia,Slovakia,both
+Slovenia,Slovenia,both
+South Africa,South Africa,both
+South Korea,South Korea,both
+Spain,Spain,both
+Sri Lanka,Sri Lanka,both
+Sweden,Sweden,both
+Thailand,Thailand,both
+Togo,Togo,both
+Turkey,Turkey,primary_only
+USA,Alabama,both
+USA,Arizona,both
+USA,Arkansas,both
+USA,California,both
+USA,Colorado,both
+USA,Connecticut,both
+USA,Florida,both
+USA,Georgia,both
+USA,Hawaii,both
+USA,Illinois,both
+USA,Indiana,both
+USA,Iowa,both
+USA,Kansas,primary_only
+USA,Kentucky,both
+USA,Louisiana,both
+USA,Maryland,both
+USA,Massachusetts,both
+USA,Michigan,both
+USA,Minnesota,both
+USA,Mississippi,primary_only
+USA,Missouri,both
+USA,Montana,both
+USA,Nebraska,both
+USA,New Mexico,both
+USA,New York,both
+USA,North Carolina,both
+USA,Ohio,both
+USA,Oklahoma,both
+USA,Oregon,primary_only
+USA,Pennsylvania,both
+USA,South Carolina,both
+USA,South Dakota,both
+USA,Tennessee,both
+USA,Texas,both
+USA,Utah,both
+USA,Vermont,both
+USA,Virginia,both
+USA,Washington,both
+USA,West Virginia,both
+USA,Wisconsin,both
+Uganda,Uganda,both
+Ukraine,Ukraine,both
+United Kingdom,England,both
+United Kingdom,Northern Ireland,both
+United Kingdom,Scotland,both
+United Kingdom,Wales,both
+United Republic of Tanzania,United Republic of Tanzania,both
+Venezuela,Venezuela,primary_only
+Vietnam,Vietnam,both
+Zambia,Zambia,both

@@ -1,0 +1,29 @@
+feature,label,family
+mct_cos,"MCT, cosine",Timing
+mct_sin,"MCT, sine",Timing
+peak_cos,"Peak week, cosine",Timing
+peak_sin,"Peak week, sine",Timing
+amplitude,Amplitude,Seasonality shape
+trough_duration,Trough duration (weeks/year),Seasonality shape
+epidemic_duration,Epidemic-core duration (weeks),Seasonality shape
+peak_to_mean,Peak-to-mean ratio,Seasonality shape
+logv_mean,Mean,Moments
+logv_sd,SD,Moments
+logv_skew,Skewness,Moments
+logv_excess_kurt,Kurtosis,Moments
+peak_week_rbar,Regularity by peak week,Timing
+mct_rbar,Regularity by MCT,Timing
+onset_to_peak_duration_mean,Onset-to-peak duration (weeks),Epidemic intervals
+peak_to_trough_duration_mean,Peak-to-trough duration (weeks),Epidemic intervals
+spline_c0,Cyclic B-spline coefficient 0,Annual profile shape
+spline_c1,Cyclic B-spline coefficient 1,Annual profile shape
+spline_c2,Cyclic B-spline coefficient 2,Annual profile shape
+spline_c3,Cyclic B-spline coefficient 3,Annual profile shape
+spline_c4,Cyclic B-spline coefficient 4,Annual profile shape
+spline_c5,Cyclic B-spline coefficient 5,Annual profile shape
+spline_c6,Cyclic B-spline coefficient 6,Annual profile shape
+spline_c7,Cyclic B-spline coefficient 7,Annual profile shape
+ls_annual_power,Annual power,Periodicity
+ls_semiannual_power,Semiannual power,Periodicity
+ls_peak_period,Dominant period (weeks),Periodicity
+n_peaks,Number of peaks per year,Seasonality shape

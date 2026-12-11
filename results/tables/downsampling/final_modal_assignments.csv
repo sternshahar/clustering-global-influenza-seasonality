@@ -1,0 +1,353 @@
+k,country,location,primary_cluster,final_modal_cluster,times_in_modal_cluster,times_sampled
+2,Afghanistan,Afghanistan,2,2,134,134
+2,Argentina,Argentina,1,1,500,500
+2,Armenia,Armenia,2,2,141,141
+2,Australia,New South Wales,1,1,500,500
+2,Australia,Northern Territory,1,1,315,315
+2,Australia,Queensland-Central,1,1,314,314
+2,Australia,Queensland-South,1,1,500,500
+2,Australia,Queensland-Tropics,1,1,290,290
+2,Australia,South Australia,1,1,500,500
+2,Australia,Tasmania,1,1,500,500
+2,Australia,Victoria,1,1,500,500
+2,Australia,Western Australia,1,1,500,500
+2,Austria,Austria,2,2,192,192
+2,Bahrain,Bahrain,1,1,281,289
+2,Bangladesh,Bangladesh,1,1,278,278
+2,Belarus,Belarus,2,2,179,179
+2,Bhutan,Bhutan,1,1,297,297
+2,Bolivia,Bolivia,1,1,320,320
+2,Brazil,Bahia,1,1,319,322
+2,Brazil,Brazil Amazon Humid Tropical (Af/Am),2,2,310,310
+2,Brazil,Brazil Central Tropical Savanna (Aw),1,1,300,300
+2,Brazil,Brazil Northeast Coast (AL+SE+PB+PE+RN),2,2,302,330
+2,Brazil,Espírito Santo,1,1,298,300
+2,Brazil,Mato Grosso + Mato Grosso do Sul,1,1,331,331
+2,Brazil,Minas Gerais,1,1,305,305
+2,Brazil,Paraná,1,1,500,500
+2,Brazil,Rio Grande do Sul,1,1,500,500
+2,Brazil,Rio de Janeiro,1,1,341,341
+2,Brazil,Santa Catarina,1,1,500,500
+2,Brazil,São Paulo,1,1,317,317
+2,Burkina Faso,Burkina Faso,1,1,236,276
+2,Cambodia,Cambodia,1,1,261,261
+2,Cameroon,Cameroon,1,1,264,264
+2,Canada,Alberta (AB),2,2,187,187
+2,Canada,British Columbia (BC),2,2,186,186
+2,Canada,Canada Northern Territories (YT+NT+NU),2,2,175,175
+2,Canada,Manitoba (MB),2,2,177,177
+2,Canada,Northern Ontario,2,2,190,190
+2,Canada,Nova scotia,2,2,150,150
+2,Canada,Saskatchewan (SK),2,2,180,180
+2,Canada,london,2,2,193,193
+2,Canada,montreal,2,2,153,153
+2,Canada,new brunswic,2,2,171,171
+2,Canada,newfoundland,2,2,187,187
+2,Canada,ottawa,2,2,173,173
+2,Canada,region nord est quebec,2,2,192,192
+2,Canada,toronto,2,2,190,190
+2,Central African Republic,Central African Republic,1,1,274,274
+2,Chile,Chile Desert North (BWk/BSk),1,1,500,500
+2,Chile,Chile Mediterranean Central (Csb/Csa),1,1,500,500
+2,Chile,Chile Temperate South (Cfb/ET),1,1,500,500
+2,China,North China,2,2,142,142
+2,China,South China,1,2,195,302
+2,"China, Hong Kong SAR","China, Hong Kong SAR",1,1,301,301
+2,Colombia,Colombia,1,1,271,271
+2,Costa Rica,Costa Rica,1,1,263,263
+2,Cuba,Cuba,1,1,301,301
+2,Côte d’Ivoire,Côte d’Ivoire,1,1,268,268
+2,Democratic Republic of the Congo,Democratic Republic of the Congo,1,2,246,325
+2,Denmark,Denmark,2,2,183,183
+2,Dominican Republic,Dominican Republic,1,1,306,306
+2,Ecuador,Ecuador,1,1,312,313
+2,Egypt,Egypt,1,2,224,299
+2,El Salvador,El Salvador,1,1,288,288
+2,Estonia,Estonia,2,2,194,194
+2,Ethiopia,Ethiopia,1,1,280,285
+2,Finland,Finland,2,2,169,170
+2,France,France,2,2,190,190
+2,French Guiana,French Guiana,1,1,284,291
+2,Georgia,Georgia,2,2,130,130
+2,Germany,Germany,2,2,171,171
+2,Ghana,Ghana,1,1,262,262
+2,Guatemala,Guatemala,1,1,294,297
+2,Haiti,Haiti,1,1,297,297
+2,Honduras,Honduras,1,1,257,257
+2,Iceland,Iceland,2,2,181,181
+2,India,India,1,1,298,298
+2,Indonesia,Indonesia,1,1,264,264
+2,Iran,Iran,2,2,145,145
+2,Iraq,Iraq,2,2,132,132
+2,Israel,Israel,2,2,142,142
+2,Jamaica,Jamaica,1,2,192,294
+2,Japan,Japan1,2,2,143,143
+2,Japan,Japan2,2,2,127,127
+2,Jordan,Jordan,2,2,151,151
+2,Kazakhstan,Kazakhstan,2,2,189,189
+2,Kenya,Kenya,1,1,262,262
+2,Laos,Laos,1,1,305,305
+2,Lebanon,Lebanon,2,2,111,111
+2,Madagascar,Madagascar,1,1,311,311
+2,Malaysia,Malaysia,1,1,261,261
+2,Mali,Mali,1,1,295,295
+2,Mauritius,Mauritius,1,1,327,327
+2,Mexico,Mexico,2,2,288,290
+2,Mongolia,Mongolia,2,2,184,184
+2,Morocco,Morocco,2,2,289,289
+2,Nepal,Nepal,1,1,291,291
+2,Netherlands,Netherlands,2,2,193,193
+2,New Caledonia,New Caledonia,1,1,341,341
+2,Nicaragua,Nicaragua,1,1,270,270
+2,Niger,Niger,1,2,177,276
+2,Nigeria,Nigeria,1,1,270,270
+2,Norway,Norway,2,2,161,161
+2,Oman,Oman,1,1,294,294
+2,Pakistan,Pakistan,2,2,138,138
+2,Panama,Panama,1,1,240,240
+2,Paraguay,Paraguay,1,1,323,323
+2,Peru,Peru,1,1,317,317
+2,Philippines,Philippines,1,1,270,270
+2,Poland,Poland,2,2,184,184
+2,Qatar,Qatar,1,1,286,286
+2,Republic of Ireland,Republic of Ireland,2,2,173,173
+2,Russia,Russia,2,2,181,181
+2,Saudi Arabia,Saudi Arabia,1,1,276,276
+2,Senegal,Senegal,1,1,265,265
+2,Singapore,Singapore,1,1,267,267
+2,Slovakia,Slovakia,2,2,158,158
+2,Slovenia,Slovenia,2,2,186,186
+2,South Africa,South Africa,1,1,500,500
+2,South Korea,South Korea,2,2,146,146
+2,Spain,Spain,2,2,120,120
+2,Sri Lanka,Sri Lanka,1,1,278,278
+2,Sweden,Sweden,2,2,160,160
+2,Thailand,Thailand,1,1,266,266
+2,Togo,Togo,1,1,290,290
+2,Turkey,Turkey,2,2,147,147
+2,USA,Alabama,2,2,119,119
+2,USA,Arizona,2,2,133,133
+2,USA,Arkansas,2,2,145,145
+2,USA,California,2,2,146,146
+2,USA,Colorado,2,2,107,107
+2,USA,Connecticut,2,2,121,121
+2,USA,Florida,2,2,232,276
+2,USA,Georgia,2,2,137,137
+2,USA,Hawaii,1,2,158,274
+2,USA,Illinois,2,2,140,140
+2,USA,Indiana,2,2,150,150
+2,USA,Iowa,2,2,148,148
+2,USA,Kansas,2,2,153,153
+2,USA,Kentucky,2,2,146,146
+2,USA,Louisiana,2,2,138,138
+2,USA,Maryland,2,2,129,129
+2,USA,Massachusetts,2,2,154,154
+2,USA,Michigan,2,2,118,118
+2,USA,Minnesota,2,2,176,176
+2,USA,Mississippi,2,2,139,139
+2,USA,Missouri,2,2,132,132
+2,USA,Montana,2,2,186,186
+2,USA,Nebraska,2,2,154,154
+2,USA,New Mexico,2,2,131,131
+2,USA,New York,2,2,136,136
+2,USA,North Carolina,2,2,145,145
+2,USA,Ohio,2,2,122,122
+2,USA,Oklahoma,2,2,145,145
+2,USA,Oregon,2,2,146,146
+2,USA,Pennsylvania,2,2,139,139
+2,USA,South Carolina,2,2,133,133
+2,USA,South Dakota,2,2,130,130
+2,USA,Tennessee,2,2,138,138
+2,USA,Texas,2,2,135,135
+2,USA,Utah,2,2,132,132
+2,USA,Vermont,2,2,131,131
+2,USA,Virginia,2,2,155,155
+2,USA,Washington,2,2,165,165
+2,USA,West Virginia,2,2,146,146
+2,USA,Wisconsin,2,2,128,128
+2,Uganda,Uganda,1,1,281,281
+2,Ukraine,Ukraine,2,2,188,188
+2,United Kingdom,England,2,2,166,166
+2,United Kingdom,Northern Ireland,2,2,156,156
+2,United Kingdom,Scotland,2,2,187,187
+2,United Kingdom,Wales,2,2,193,193
+2,United Republic of Tanzania,United Republic of Tanzania,1,1,276,318
+2,Venezuela,Venezuela,1,1,256,256
+2,Vietnam,Vietnam,1,1,289,289
+2,Zambia,Zambia,1,1,330,330
+3,Afghanistan,Afghanistan,3,3,134,134
+3,Argentina,Argentina,2,2,263,500
+3,Armenia,Armenia,3,3,141,141
+3,Australia,New South Wales,2,2,497,500
+3,Australia,Northern Territory,2,2,313,315
+3,Australia,Queensland-Central,2,2,312,314
+3,Australia,Queensland-South,2,2,496,500
+3,Australia,Queensland-Tropics,2,2,289,290
+3,Australia,South Australia,2,2,497,500
+3,Australia,Tasmania,2,2,497,500
+3,Australia,Victoria,2,2,497,500
+3,Australia,Western Australia,2,2,497,500
+3,Austria,Austria,3,3,192,192
+3,Bahrain,Bahrain,1,1,273,289
+3,Bangladesh,Bangladesh,2,2,160,278
+3,Belarus,Belarus,3,3,179,179
+3,Bhutan,Bhutan,1,1,296,297
+3,Bolivia,Bolivia,2,1,256,320
+3,Brazil,Bahia,2,1,189,322
+3,Brazil,Brazil Amazon Humid Tropical (Af/Am),2,3,263,310
+3,Brazil,Brazil Central Tropical Savanna (Aw),2,1,178,300
+3,Brazil,Brazil Northeast Coast (AL+SE+PB+PE+RN),2,3,142,330
+3,Brazil,Espírito Santo,2,1,154,300
+3,Brazil,Mato Grosso + Mato Grosso do Sul,2,2,185,331
+3,Brazil,Minas Gerais,2,2,172,305
+3,Brazil,Paraná,2,2,263,500
+3,Brazil,Rio Grande do Sul,2,2,263,500
+3,Brazil,Rio de Janeiro,2,2,182,341
+3,Brazil,Santa Catarina,2,2,263,500
+3,Brazil,São Paulo,2,2,186,317
+3,Burkina Faso,Burkina Faso,1,1,259,276
+3,Cambodia,Cambodia,2,2,192,261
+3,Cameroon,Cameroon,1,1,254,264
+3,Canada,Alberta (AB),3,3,187,187
+3,Canada,British Columbia (BC),3,3,186,186
+3,Canada,Canada Northern Territories (YT+NT+NU),3,3,175,175
+3,Canada,Manitoba (MB),3,3,177,177
+3,Canada,Northern Ontario,3,3,190,190
+3,Canada,Nova scotia,3,3,150,150
+3,Canada,Saskatchewan (SK),3,3,180,180
+3,Canada,london,3,3,193,193
+3,Canada,montreal,3,3,153,153
+3,Canada,new brunswic,3,3,171,171
+3,Canada,newfoundland,3,3,187,187
+3,Canada,ottawa,3,3,173,173
+3,Canada,region nord est quebec,3,3,192,192
+3,Canada,toronto,3,3,190,190
+3,Central African Republic,Central African Republic,2,1,209,274
+3,Chile,Chile Desert North (BWk/BSk),2,2,475,500
+3,Chile,Chile Mediterranean Central (Csb/Csa),2,2,491,500
+3,Chile,Chile Temperate South (Cfb/ET),2,2,497,500
+3,China,North China,3,3,142,142
+3,China,South China,1,3,202,302
+3,"China, Hong Kong SAR","China, Hong Kong SAR",1,1,294,301
+3,Colombia,Colombia,1,1,270,271
+3,Costa Rica,Costa Rica,1,1,255,263
+3,Cuba,Cuba,1,1,294,301
+3,Côte d’Ivoire,Côte d’Ivoire,1,1,263,268
+3,Democratic Republic of the Congo,Democratic Republic of the Congo,1,1,313,325
+3,Denmark,Denmark,3,3,183,183
+3,Dominican Republic,Dominican Republic,1,1,304,306
+3,Ecuador,Ecuador,1,1,313,313
+3,Egypt,Egypt,1,3,218,299
+3,El Salvador,El Salvador,2,1,231,288
+3,Estonia,Estonia,3,3,194,194
+3,Ethiopia,Ethiopia,1,1,280,285
+3,Finland,Finland,3,3,154,170
+3,France,France,3,3,190,190
+3,French Guiana,French Guiana,1,1,285,291
+3,Georgia,Georgia,3,3,130,130
+3,Germany,Germany,3,3,171,171
+3,Ghana,Ghana,1,1,257,262
+3,Guatemala,Guatemala,1,1,296,297
+3,Haiti,Haiti,1,1,297,297
+3,Honduras,Honduras,1,1,252,257
+3,Iceland,Iceland,3,3,181,181
+3,India,India,1,1,297,298
+3,Indonesia,Indonesia,1,1,261,264
+3,Iran,Iran,3,3,145,145
+3,Iraq,Iraq,3,3,132,132
+3,Israel,Israel,3,3,142,142
+3,Jamaica,Jamaica,1,1,284,294
+3,Japan,Japan1,3,3,143,143
+3,Japan,Japan2,3,3,127,127
+3,Jordan,Jordan,3,3,151,151
+3,Kazakhstan,Kazakhstan,3,3,189,189
+3,Kenya,Kenya,1,1,260,262
+3,Laos,Laos,1,1,292,305
+3,Lebanon,Lebanon,3,3,111,111
+3,Madagascar,Madagascar,1,1,311,311
+3,Malaysia,Malaysia,1,1,261,261
+3,Mali,Mali,1,1,294,295
+3,Mauritius,Mauritius,1,1,324,327
+3,Mexico,Mexico,3,3,276,290
+3,Mongolia,Mongolia,3,3,184,184
+3,Morocco,Morocco,3,3,289,289
+3,Nepal,Nepal,1,1,291,291
+3,Netherlands,Netherlands,3,3,193,193
+3,New Caledonia,New Caledonia,1,1,338,341
+3,Nicaragua,Nicaragua,2,2,138,270
+3,Niger,Niger,1,1,239,276
+3,Nigeria,Nigeria,1,1,265,270
+3,Norway,Norway,3,3,161,161
+3,Oman,Oman,1,1,285,294
+3,Pakistan,Pakistan,3,3,138,138
+3,Panama,Panama,2,1,152,240
+3,Paraguay,Paraguay,2,1,179,323
+3,Peru,Peru,1,1,314,317
+3,Philippines,Philippines,1,1,263,270
+3,Poland,Poland,3,3,184,184
+3,Qatar,Qatar,1,2,151,286
+3,Republic of Ireland,Republic of Ireland,3,3,173,173
+3,Russia,Russia,3,3,181,181
+3,Saudi Arabia,Saudi Arabia,1,2,197,276
+3,Senegal,Senegal,1,1,235,265
+3,Singapore,Singapore,1,1,264,267
+3,Slovakia,Slovakia,3,3,158,158
+3,Slovenia,Slovenia,3,3,186,186
+3,South Africa,South Africa,2,2,263,500
+3,South Korea,South Korea,3,3,146,146
+3,Spain,Spain,3,3,120,120
+3,Sri Lanka,Sri Lanka,1,1,276,278
+3,Sweden,Sweden,3,3,160,160
+3,Thailand,Thailand,1,1,254,266
+3,Togo,Togo,1,1,271,290
+3,Turkey,Turkey,3,3,147,147
+3,USA,Alabama,3,3,119,119
+3,USA,Arizona,3,3,133,133
+3,USA,Arkansas,3,3,145,145
+3,USA,California,3,3,146,146
+3,USA,Colorado,3,3,107,107
+3,USA,Connecticut,3,3,121,121
+3,USA,Florida,3,3,249,276
+3,USA,Georgia,3,3,137,137
+3,USA,Hawaii,1,3,189,274
+3,USA,Illinois,3,3,140,140
+3,USA,Indiana,3,3,150,150
+3,USA,Iowa,3,3,148,148
+3,USA,Kansas,3,3,153,153
+3,USA,Kentucky,3,3,146,146
+3,USA,Louisiana,3,3,138,138
+3,USA,Maryland,3,3,129,129
+3,USA,Massachusetts,3,3,154,154
+3,USA,Michigan,3,3,118,118
+3,USA,Minnesota,3,3,176,176
+3,USA,Mississippi,3,3,139,139
+3,USA,Missouri,3,3,132,132
+3,USA,Montana,3,3,186,186
+3,USA,Nebraska,3,3,154,154
+3,USA,New Mexico,3,3,131,131
+3,USA,New York,3,3,136,136
+3,USA,North Carolina,3,3,145,145
+3,USA,Ohio,3,3,122,122
+3,USA,Oklahoma,3,3,145,145
+3,USA,Oregon,3,3,146,146
+3,USA,Pennsylvania,3,3,139,139
+3,USA,South Carolina,3,3,133,133
+3,USA,South Dakota,3,3,130,130
+3,USA,Tennessee,3,3,138,138
+3,USA,Texas,3,3,135,135
+3,USA,Utah,3,3,132,132
+3,USA,Vermont,3,3,131,131
+3,USA,Virginia,3,3,155,155
+3,USA,Washington,3,3,165,165
+3,USA,West Virginia,3,3,146,146
+3,USA,Wisconsin,3,3,128,128
+3,Uganda,Uganda,1,1,272,281
+3,Ukraine,Ukraine,3,3,188,188
+3,United Kingdom,England,3,3,166,166
+3,United Kingdom,Northern Ireland,3,3,156,156
+3,United Kingdom,Scotland,3,3,187,187
+3,United Kingdom,Wales,3,3,193,193
+3,United Republic of Tanzania,United Republic of Tanzania,1,1,317,318
+3,Venezuela,Venezuela,1,1,255,256
+3,Vietnam,Vietnam,1,1,288,289
+3,Zambia,Zambia,1,1,323,330

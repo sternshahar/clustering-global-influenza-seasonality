@@ -1,0 +1,177 @@
+country,location,min_size_5,min_size_10,min_size_15
+Afghanistan,Afghanistan,-1,2,2
+Argentina,Argentina,2,1,1
+Armenia,Armenia,4,2,2
+Australia,New South Wales,3,-1,-1
+Australia,Northern Territory,-1,-1,-1
+Australia,Queensland-Central,-1,-1,-1
+Australia,Queensland-South,-1,-1,-1
+Australia,Queensland-Tropics,-1,-1,-1
+Australia,South Australia,3,-1,-1
+Australia,Tasmania,3,-1,-1
+Australia,Victoria,3,-1,-1
+Australia,Western Australia,3,-1,-1
+Austria,Austria,4,2,2
+Bahrain,Bahrain,-1,2,2
+Bangladesh,Bangladesh,2,1,1
+Belarus,Belarus,-1,-1,-1
+Bhutan,Bhutan,-1,-1,-1
+Bolivia,Bolivia,2,1,1
+Brazil,Bahia,2,1,1
+Brazil,Espírito Santo,2,1,1
+Brazil,Mato Grosso + Mato Grosso do Sul,2,1,1
+Brazil,Minas Gerais,2,1,1
+Brazil,Paraná,2,1,1
+Brazil,Rio Grande do Sul,2,1,1
+Brazil,Rio de Janeiro,2,1,1
+Brazil,Santa Catarina,2,1,1
+Brazil,São Paulo,2,1,1
+Burkina Faso,Burkina Faso,-1,-1,-1
+Cambodia,Cambodia,-1,-1,-1
+Cameroon,Cameroon,1,2,2
+Canada,Alberta (AB),4,2,2
+Canada,British Columbia (BC),4,2,2
+Canada,Canada Northern Territories (YT+NT+NU),-1,2,2
+Canada,Manitoba (MB),4,2,2
+Canada,Northern Ontario,4,2,2
+Canada,Nova scotia,4,2,2
+Canada,Saskatchewan (SK),4,2,2
+Canada,london,4,2,2
+Canada,montreal,4,2,2
+Canada,new brunswic,4,2,2
+Canada,newfoundland,4,2,2
+Canada,ottawa,4,2,2
+Canada,region nord est quebec,4,2,2
+Canada,toronto,4,2,2
+Central African Republic,Central African Republic,-1,-1,-1
+Chile,Chile Desert North (BWk/BSk),-1,-1,-1
+Chile,Chile Mediterranean Central (Csb/Csa),-1,-1,-1
+Chile,Chile Temperate South (Cfb/ET),-1,-1,-1
+China,North China,4,2,2
+China,South China,-1,-1,-1
+"China, Hong Kong SAR","China, Hong Kong SAR",-1,-1,-1
+Colombia,Colombia,-1,2,2
+Costa Rica,Costa Rica,-1,-1,-1
+Cuba,Cuba,1,2,2
+Côte d’Ivoire,Côte d’Ivoire,1,2,2
+Democratic Republic of the Congo,Democratic Republic of the Congo,-1,-1,-1
+Denmark,Denmark,4,2,2
+Dominican Republic,Dominican Republic,-1,2,2
+Ecuador,Ecuador,-1,-1,-1
+Egypt,Egypt,4,2,2
+El Salvador,El Salvador,2,1,1
+Estonia,Estonia,4,2,2
+Ethiopia,Ethiopia,-1,2,2
+Finland,Finland,-1,-1,-1
+France,France,4,2,2
+French Guiana,French Guiana,-1,-1,-1
+Georgia,Georgia,4,2,2
+Germany,Germany,4,2,2
+Ghana,Ghana,1,2,2
+Guatemala,Guatemala,-1,2,2
+Haiti,Haiti,-1,-1,-1
+Honduras,Honduras,-1,-1,-1
+Iceland,Iceland,4,2,2
+India,India,-1,-1,-1
+Indonesia,Indonesia,-1,2,2
+Iran,Iran,4,2,2
+Iraq,Iraq,-1,2,2
+Israel,Israel,4,2,2
+Jamaica,Jamaica,-1,2,2
+Japan,Japan1,4,2,2
+Japan,Japan2,-1,-1,-1
+Jordan,Jordan,4,2,2
+Kazakhstan,Kazakhstan,4,2,2
+Kenya,Kenya,-1,-1,-1
+Laos,Laos,-1,-1,-1
+Lebanon,Lebanon,4,2,2
+Madagascar,Madagascar,-1,-1,-1
+Malaysia,Malaysia,-1,-1,-1
+Mali,Mali,-1,-1,-1
+Mauritius,Mauritius,-1,-1,-1
+Mexico,Mexico,4,2,2
+Mongolia,Mongolia,4,2,2
+Morocco,Morocco,4,2,2
+Nepal,Nepal,-1,-1,-1
+Netherlands,Netherlands,4,2,2
+New Caledonia,New Caledonia,-1,-1,-1
+Nicaragua,Nicaragua,-1,-1,-1
+Niger,Niger,-1,2,2
+Nigeria,Nigeria,-1,2,2
+Norway,Norway,4,2,2
+Oman,Oman,4,2,2
+Pakistan,Pakistan,-1,-1,-1
+Panama,Panama,2,1,1
+Paraguay,Paraguay,2,1,1
+Peru,Peru,-1,-1,-1
+Philippines,Philippines,1,2,2
+Poland,Poland,4,2,2
+Qatar,Qatar,4,2,2
+Republic of Ireland,Republic of Ireland,4,2,2
+Russia,Russia,4,2,2
+Saudi Arabia,Saudi Arabia,-1,2,2
+Senegal,Senegal,-1,2,2
+Singapore,Singapore,-1,-1,-1
+Slovakia,Slovakia,4,2,2
+Slovenia,Slovenia,4,2,2
+South Africa,South Africa,2,1,1
+South Korea,South Korea,4,2,2
+Spain,Spain,4,2,2
+Sri Lanka,Sri Lanka,-1,-1,-1
+Sweden,Sweden,4,2,2
+Thailand,Thailand,-1,-1,-1
+Togo,Togo,-1,-1,-1
+Turkey,Turkey,4,2,2
+USA,Alabama,4,2,2
+USA,Arizona,4,2,2
+USA,Arkansas,4,2,2
+USA,California,4,2,2
+USA,Colorado,4,2,2
+USA,Connecticut,4,2,2
+USA,Florida,4,2,2
+USA,Georgia,4,2,2
+USA,Hawaii,4,2,2
+USA,Illinois,4,2,2
+USA,Indiana,4,2,2
+USA,Iowa,4,2,2
+USA,Kansas,4,2,2
+USA,Kentucky,4,2,2
+USA,Louisiana,4,2,2
+USA,Maryland,4,2,2
+USA,Massachusetts,4,2,2
+USA,Michigan,4,2,2
+USA,Minnesota,4,2,2
+USA,Mississippi,4,2,2
+USA,Missouri,4,2,2
+USA,Montana,4,2,2
+USA,Nebraska,4,2,2
+USA,New Mexico,4,2,2
+USA,New York,4,2,2
+USA,North Carolina,4,2,2
+USA,Ohio,4,2,2
+USA,Oklahoma,4,2,2
+USA,Oregon,4,2,2
+USA,Pennsylvania,4,2,2
+USA,South Carolina,4,2,2
+USA,South Dakota,-1,2,2
+USA,Tennessee,4,2,2
+USA,Texas,4,2,2
+USA,Utah,4,2,2
+USA,Vermont,4,2,2
+USA,Virginia,4,2,2
+USA,Washington,4,2,2
+USA,West Virginia,4,2,2
+USA,Wisconsin,4,2,2
+Uganda,Uganda,1,2,2
+Ukraine,Ukraine,4,2,2
+United Kingdom,England,4,2,2
+United Kingdom,Northern Ireland,4,2,2
+United Kingdom,Scotland,4,2,2
+United Kingdom,Wales,4,2,2
+United Republic of Tanzania,United Republic of Tanzania,-1,-1,-1
+Venezuela,Venezuela,-1,-1,-1
+Vietnam,Vietnam,-1,-1,-1
+Zambia,Zambia,1,2,2
+Brazil,Brazil Amazon Humid Tropical (Af/Am),2,1,1
+Brazil,Brazil Central Tropical Savanna (Aw),2,1,1
+Brazil,Brazil Northeast Coast (AL+SE+PB+PE+RN),2,1,1
