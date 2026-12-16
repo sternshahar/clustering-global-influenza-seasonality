@@ -15,4 +15,6 @@ Run order:
         7_latitude_downsampling.ipynb
         8_results_figures.ipynb
 
+## Data Sources
 
+The influenza surveillance, geographic, climate, and population data sources used in this study are documented in [Data Sources and References](references/DATA_SOURCES_AND_REFERENCES.txt).

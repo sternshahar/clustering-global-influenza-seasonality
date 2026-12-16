@@ -1,0 +1,69 @@
+DATA SOURCES AND REFERENCES
+Patterns of Global Influenza Seasonality and Their Association with Climate
+========================================================================
+
+1. INFLUENZA SURVEILLANCE DATA
+
+World Health Organization (WHO) FluNet: 
+https://www.who.int/tools/flunet
+
+United States, Centers for Disease Control and Prevention. FluView – Weekly U.S. Influenza Surveillance Report  
+https://www.cdc.gov/fluview/
+
+Australian Sentinel Practices Research Network. ASPREN
+https://www.aspren.adelaide.edu.au/
+
+Queensland, Australia
+Queensland Health. Queensland acute respiratory infection surveillance reports. 
+https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/diseases-infection/surveillance/reports/flu
+
+Ministério da Saúde (Brasil). SIVEP-Gripe / SRAG open data (Brazil). 
+https://dadosabertos.saude.gov.br/dataset/srag-2019-a-2026
+
+Public Health Agency of Canada. FluWatch+ weekly and annual reports. 
+https://www.canada.ca/en/public-health/services/diseases/flu-influenza/influenza-surveillance/weekly-influenza-reports.html
+
+Instituto de Salud Pública de Chile. Respiratory-virus surveillance reports. 
+https://www.ispch.cl/virusrespiratorios/
+
+Chinese National Influenza Center. Chinese National Influenza Center weekly reports. 
+https://ivdc.chinacdc.cn/cnic/en/Surveillance/WeeklyReport/
+
+Robert Koch Institute. RKI AGI weekly reports (Germany). 
+https://influenza.rki.de/Wochenberichte.aspx
+
+Israel Center for Disease Control (ICDC), Ministry of Health. Weekly influenza surveillance reports. 
+https://www.gov.il/he/departments/units/icdc_unit/govil-landing-page
+
+Japan Institute for Health Security. JIHS influenza epidemiological reports. 
+https://id-info.jihs.go.jp/surveillance/idwr/article/influenza/article.html
+
+New Zealand Institute for Public Health and Forensic Science. PHF Science respiratory illness dashboard. 
+https://www.phfscience.nz/digital-library/respiratory-illness-dashboard/
+
+
+2. GEOGRAPHIC, CLIMATE AND POPULATION DATA
+
+Natural Earth – Geographic boundaries
+Natural Earth Vector Data, version 5.1.1.
+Provides global vector datasets of national and subnational boundaries, coastlines and other geographic features at multiple cartographic scales. Used to assemble geographic boundaries and produce maps.
+https://www.naturalearthdata.com/
+https://github.com/nvkelso/natural-earth-vector/tree/v5.1.1
+
+GADM – Administrative boundaries
+Database of Global Administrative Areas (GADM), version 4.1 (2022).
+Provides detailed geographic polygons for countries and their administrative subdivisions, including states, provinces and districts. Used to obtain administrative boundaries for surveillance locations.
+https://gadm.org/
+https://gadm.org/download_country.html
+
+Köppen–Geiger climate classification
+Beck HE, Zimmermann NE, McVicar TR, Vergopolan N, Berg A, Wood EF. Present and future Köppen-Geiger climate classification maps at 1-km resolution. Scientific Data 2018;5:180214.
+The dataset provides global raster maps of present-day (1980–2016) and projected future (2071–2100) climate classifications at approximately 1-km spatial resolution. Climate classes are defined using long-term temperature and precipitation patterns and organized into five major groups: tropical (A), arid (B), temperate (C), continental (D), and polar (E), with finer subdivisions. The study used the major climate classes to characterize surveillance locations.
+https://doi.org/10.1038/sdata.2018.214
+https://www.gloh2o.org/koppen/
+
+Global Human Settlement Layer (GHSL) – Population data
+Pesaresi M, Schiavina M, Politis P, et al. Advances on the Global Human Settlement Layer by joint assessment of Earth Observation and population survey data. International Journal of Digital Earth 2024;17.
+The GHS-POP product provides spatially distributed population counts in raster format, derived from population census or survey data and information on built-up areas. The study used population data at approximately 1-km resolution to weight climate classes within each surveillance location. Each location was assigned the major Köppen–Geiger class containing the largest share of its population.
+https://ghsl.jrc.ec.europa.eu/
+https://ghsl.jrc.ec.europa.eu/download.php
